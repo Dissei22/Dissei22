@@ -33,5 +33,5 @@ Estudio el **9.º ciclo de Ingeniería de Sistemas y Computación** en la Univer
 ### 📊 Estadísticas
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=Dissei22&theme=tokyonight" alt="Estadísticas de GitHub de Dissei22" />
+  <img src="https://streak-stats.demolab.com/?user=Dissei22&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones de Dissei22" />
 </p>
